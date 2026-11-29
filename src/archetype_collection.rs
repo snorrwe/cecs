@@ -1,6 +1,6 @@
-//! Archetype collection
-//! Flat storage with ordered archetypes
-//! Iteration order must be stable by the key
+//! Archetype collection.
+//! Flat storage with ordered archetypes.
+//! Iteration order is stable.
 //!
 
 use std::pin::Pin;
