@@ -149,7 +149,7 @@ impl JobPool {
                 init,
                 reduce,
                 // _can_ create up to 2^x recursive jobs, so caution is required
-                self.parallelism().get().ilog2() as usize,
+                self.parallelism().ilog2() as usize,
             )
         }
     }
