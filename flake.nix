@@ -1,20 +1,16 @@
 {
   description = "cecs devshell";
 
-  inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/master";
-    rust-overlay.url = "github:oxalica/rust-overlay";
-    flake-utils.url = "github:numtide/flake-utils";
-  };
-
   outputs =
-    inputs@{
-      self,
-      nixpkgs,
-      rust-overlay,
-      flake-utils,
-      ...
-    }:
+    { self, ... }@args:
+    let
+      inputs = (import ./.tack) { overrides = args.tackOverrides or { }; };
+      inherit (inputs)
+        nixpkgs
+        rust-overlay
+        flake-utils
+        ;
+    in
     flake-utils.lib.eachDefaultSystem (
       system:
       let
@@ -47,6 +43,8 @@
 
             # benchmarks
             gnuplot
+
+            tack
           ];
         };
       }

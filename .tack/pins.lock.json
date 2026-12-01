@@ -1,0 +1,34 @@
+{
+  "$declared": {
+    "flake-utils": "github:numtide/flake-utils",
+    "nixpkgs": "github:NixOS/nixpkgs/master",
+    "rust-overlay": "github:oxalica/rust-overlay"
+  },
+  "flake-utils": {
+    "type": "github",
+    "owner": "numtide",
+    "repo": "flake-utils",
+    "rev": "cd489559845d81f673a12885576016c65cbe9363",
+    "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
+    "lastModified": 1794427683,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "855ce891f52fa6441ff1016c22c3824f846f0abb",
+    "narHash": "sha256-b04uqrZ7fp88TUzj4NJHRqIIAYPUa722VKg4wGAR8xs=",
+    "lastModified": 1796166089,
+    "public": true
+  },
+  "rust-overlay": {
+    "type": "github",
+    "owner": "oxalica",
+    "repo": "rust-overlay",
+    "rev": "5543c39be2dcdd4e126736a764789e7ed7af4f74",
+    "narHash": "sha256-63hPYv/hYH04y0RhFwlmJSgnT9QKLQ26Uza3GWH0x5U=",
+    "lastModified": 1796151532,
+    "public": true
+  }
+}
